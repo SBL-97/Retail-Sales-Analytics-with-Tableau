@@ -143,7 +143,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='ST2187_coursework_dataset_2020-21(Modified)' name='excel-direct.192ok2g1fuhw001gzedrp1x83i2v'>
-            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/sl164016/OneDrive - GSK/Desktop/Course Work/ST2187_Biz analytics/ST2187_coursework_dataset_2020-21(Modified).xlsx' interpretationMode='0' password='' server='' validate='no' />
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='retail-sales.xlsx' interpretationMode='0' password='' server='' validate='no' />
           </named-connection>
         </named-connections>
         <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='excel-direct.192ok2g1fuhw001gzedrp1x83i2v' name='Order' table='[Order$]' type='table'>
